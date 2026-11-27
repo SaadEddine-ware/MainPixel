@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">MainPixel school platform</title>
+  <desc id="desc">Dark technical banner showing a multi-tenant school platform with FastAPI, PostgreSQL, Redis, and role-based portals.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b0e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00ffcc"/>
+      <stop offset="100%" stop-color="#febc2e"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#febc2e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#febc2e" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#febc2e" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1b242c" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sweep { animation: sweep 7s linear infinite; }
+      .flow { stroke-dasharray: 8 10; animation: dash 1.4s linear infinite; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes sweep { from { transform: translateX(-220px); } to { transform: translateX(1220px); } }
+      @keyframes dash { to { stroke-dashoffset: -36; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .sweep,.flow,.pulse { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+  <g class="sweep"><rect x="0" y="0" width="180" height="320" fill="url(#sweep)"/></g>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#2a343d" stroke-width="2"/>
+  <g transform="translate(46 52)">
+    <rect width="92" height="92" rx="18" fill="#0f171c" stroke="url(#edge)" stroke-width="2"/>
+    <path d="M18 70 V34 H46 V70 M46 52 H74 V70" fill="none" stroke="#00ffcc" stroke-width="3"/>
+    <path d="M16 74 H78" stroke="#febc2e" stroke-width="3"/>
+  </g>
+  <text x="162" y="91" font-size="52" font-weight="700" fill="#e6edf3">MAINPIXEL</text>
+  <text x="420" y="91" font-size="18" font-weight="700" fill="#febc2e">SCHOOL PLATFORM</text>
+  <text x="164" y="126" font-size="16" fill="#8b949e">Multi-tenant academic operations: students, grades, attendance, fees, and portals.</text>
+  <g transform="translate(58 188)">
+    <rect width="186" height="62" rx="12" fill="#0f171c" stroke="#00ffcc"/>
+    <text x="16" y="26" font-size="12" fill="#00ffcc">API</text>
+    <text x="16" y="48" font-size="16" fill="#e6edf3">FastAPI /api/v1</text>
+  </g>
+  <path d="M244 219 H324" stroke="#00ffcc" stroke-width="2" fill="none" class="flow"/><path d="M314 214 L324 219 L314 224 Z" fill="#00ffcc"/>
+  <g transform="translate(324 188)">
+    <rect width="176" height="62" rx="12" fill="#0f171c" stroke="#2a343d"/>
+    <text x="16" y="26" font-size="12" fill="#8b949e">TENANT GUARD</text>
+    <text x="16" y="48" font-size="16" fill="#e6edf3">school_id scope</text>
+  </g>
+  <path d="M500 219 H580" stroke="#00ffcc" stroke-width="2" fill="none" class="flow"/><path d="M570 214 L580 219 L570 224 Z" fill="#00ffcc"/>
+  <g transform="translate(580 188)">
+    <rect width="196" height="62" rx="12" fill="#0f171c" stroke="#febc2e"/>
+    <text x="16" y="26" font-size="12" fill="#febc2e">STATE</text>
+    <text x="16" y="48" font-size="16" fill="#e6edf3">PostgreSQL / Redis</text>
+  </g>
+  <path d="M776 219 H856" stroke="#00ffcc" stroke-width="2" fill="none" class="flow"/><path d="M846 214 L856 219 L846 224 Z" fill="#00ffcc"/>
+  <g transform="translate(856 188)">
+    <rect width="286" height="62" rx="12" fill="#0f171c" stroke="#ff2e88"/>
+    <text x="16" y="26" font-size="12" fill="#ff2e88">CLIENTS</text>
+    <text x="16" y="48" font-size="16" fill="#e6edf3">admin / teacher / portals</text>
+  </g>
+  <circle cx="1100" cy="74" r="5" fill="#28c840" class="pulse"/>
+  <text x="1114" y="79" font-size="13" fill="#28c840">ci: pytest</text>
+  <text x="58" y="286" font-size="13" fill="#8b949e">JWT auth  |  Alembic migrations  |  Docker Compose  |  Moroccan curriculum</text>
+</svg>
